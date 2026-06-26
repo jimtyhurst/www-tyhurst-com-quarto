@@ -1,0 +1,9 @@
+# Quarto
+/.quarto/
+/_site/
+
+# vscode project settings
+.vscode/*
+
+# Mac OS-specific storage files
+.DS_Store
